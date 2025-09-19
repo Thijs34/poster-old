@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Personal Poster — Thijs van den Broek</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <div class="poster" id="poster">
+    <div class="gridlines"></div>
+    <canvas id="particles"></canvas>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="safe-zone">
+        <h1>Thijs van den Broek</h1>
+        <p class="tagline">ICT student • Designer • Developer</p>
+        <p class="bio">I build engaging web experiences and apps with a focus on clean code and user-centered design.</p>
+      </div>
+      <div class="portrait-wrap">
+        <div class="ring"></div>
+        <img class="photo" src="https://i.postimg.cc/pLzwTHQG/2025-01-14-12-15-36-965.jpg" alt="Portrait of Thijs van den Broek"/>
+      </div>
+      <div class="chips" id="chips"></div>
+    </section>
+
+    <!-- FEATURE BAND -->
+    <section class="band" id="band">
+      <div class="panel do">
+        <h3>What I Do</h3>
+        <ul>
+          <li>Web & mobile app development</li>
+          <li>Interactive user experiences</li>
+          <li>Clean, maintainable code</li>
+        </ul>
+        <div class="stack" aria-label="Core stack">
+          <span>React</span><span>TypeScript</span><span>Node.js</span><span>CSS</span><span>Figma</span>
+        </div>
+      </div>
+      <div class="panel high">
+        <h3>My Passions</h3>
+        <div class="slideshow-container" id="slideshow">
+          <div class="slide active" style="background-image: url('https://i.postimg.cc/qMMXbVvt/Ontwerp-zonder-titel-1.png')">
+            <div class="slide-caption">Staying active at the gym</div>
+          </div>
+          <div class="slide" style="background-image: url('https://i.postimg.cc/3wPnVLbs/Ontwerp-zonder-titel.png')">
+            <div class="slide-caption">going out</div>
+          </div>
+          <div class="slide-indicators">
+            <div class="indicator active" data-index="0"></div>
+            <div class="indicator" data-index="1"></div>
+          </div>
+        </div>
+        <div class="stack" style="margin-top:.9rem">
+          <span>Fitness</span><span>Gaming</span><span>Socializing</span><span>Nightlife</span>
+        </div>
+      </div>
+      <div class="panel contact">
+        <div>
+          <h3>Get in Touch</h3>
+          <div>thijs@example.com</div>
+          <small>@thijsvdbroek • thijsvdbroek.com</small>
+        </div>
+        <div>
+          <a class="cta" href="#" target="_blank" rel="noopener">View Portfolio</a>
+        </div>
+      </div>
+      <div class="aurora"></div>
+    </section>
+
+    <!-- BOTTOM TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <span>Web Development • Apps • UX Design • Gaming • Fitness • Nightlife • Socializing •</span>
+      <span>Web Development • Apps • UX Design • Gaming • Fitness • Nightlife • Socializing •</span>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
